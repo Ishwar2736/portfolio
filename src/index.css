@@ -1,0 +1,72 @@
+:root {
+  --primary: #2563eb;
+  --accent: #f59e0b;
+  --text: #10243e;
+  --muted: #5b6b7a;
+  --light: #f8fbfd;
+  --white: #ffffff;
+  --surface: rgba(255, 255, 255, 0.9);
+  --border: rgba(15, 23, 42, 0.08);
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  --font-main: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background: var(--light);
+  color: var(--text);
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body[data-theme="dark"] {
+  --primary: #60a5fa;
+  --accent: #fbbf24;
+  --text: #f8fafc;
+  --muted: #cbd5e1;
+  --light: #07111d;
+  --white: #0f172a;
+  --surface: rgba(15, 23, 42, 0.9);
+  --border: rgba(255, 255, 255, 0.1);
+  --shadow: 0 10px 30px rgba(2, 8, 23, 0.3);
+  background: linear-gradient(135deg, #020617 0%, #0f172a 100%);
+  color: var(--text);
+}
+
+body[data-theme="dark"] .hero-section,
+body[data-theme="dark"] .about-section,
+body[data-theme="dark"] .skills-section,
+body[data-theme="dark"] .projects-section,
+body[data-theme="dark"] .contact-section {
+  background: transparent;
+}
+
+body[data-theme="dark"] .highlight {
+  color: var(--accent);
+}
+
+body[data-theme="dark"] .about-content,
+body[data-theme="dark"] .skill-card,
+body[data-theme="dark"] .project-card,
+body[data-theme="dark"] .contact-form {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: var(--shadow);
+}
+
+body[data-theme="dark"] .progress-bar {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+body[data-theme="dark"] .progress {
+  background: linear-gradient(90deg, var(--accent), #fde68a);
+}
+
+body[data-theme="dark"] .site-footer {
+  background: linear-gradient(135deg, #020617, #111827);
+}

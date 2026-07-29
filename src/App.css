@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f8fbfd 0%, #eef4f7 100%);
+  color: #10243e;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
+
+::selection {
+  background: #2563eb;
+  color: #ffffff;
+}

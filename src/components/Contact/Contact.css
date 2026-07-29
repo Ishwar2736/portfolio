@@ -1,0 +1,99 @@
+.contact-section {
+  padding: 88px 7%;
+}
+
+.contact-section h2 {
+  text-align: center;
+  color: #0f3b5c;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.contact-text {
+  text-align: center;
+  color: #5b6b7a;
+  margin-bottom: 24px;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.contact-form {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 7px;
+  color: #10243e;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #dce5eb;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+}
+
+.contact-btn {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 72px 20px;
+  }
+
+  .contact-form {
+    padding: 20px;
+  }
+}
+
+body[data-theme="dark"] .contact-form {
+  background: #0f172a;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+body[data-theme="dark"] .contact-text,
+body[data-theme="dark"] .form-group label {
+  color: #f8fafc;
+}
+
+body[data-theme="dark"] .contact-text {
+  color: #cbd5e1;
+}
+
+body[data-theme="dark"] .form-group input,
+body[data-theme="dark"] .form-group textarea {
+  background: #0f172a;
+  color: #f8fafc;
+  border-color: rgba(255, 255, 255, 0.1);
+}

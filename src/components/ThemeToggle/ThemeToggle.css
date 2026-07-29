@@ -1,0 +1,47 @@
+.theme-toggle {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.theme-toggle:hover {
+  transform: scale(1.2);
+}
+
+/* Dark Theme Styles */
+
+body[data-theme="dark"] {
+  background-color: #111827;
+  color: #ffffff;
+}
+
+body[data-theme="dark"] .site-header,
+body[data-theme="dark"] .navbar {
+  background-color: #1a1a1a;
+}
+
+body[data-theme="dark"] .hero-section {
+  background: linear-gradient(135deg, #111827, #1f2937);
+}
+
+body[data-theme="dark"] .about-section,
+body[data-theme="dark"] .projects-section,
+body[data-theme="dark"] .contact-section {
+  background-color: #111827;
+}
+
+body[data-theme="dark"] .skill-item,
+body[data-theme="dark"] .project-card {
+  background-color: #1f2937;
+  color: #ffffff;
+}
+
+body[data-theme="dark"] input,
+body[data-theme="dark"] textarea {
+  background-color: #1f2937;
+  color: #ffffff;
+  border: 1px solid #555;
+}
