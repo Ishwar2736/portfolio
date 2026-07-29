@@ -23,7 +23,7 @@ function Header() {
   return (
     <header className="site-header">
       <nav className="navbar">
-        <div className="logo">APS</div>
+        <div className="logo">ISP</div>
 
         <ul className={menuOpen ? "nav-links active" : "nav-links"}>
           <li>
