@@ -1,18 +1,123 @@
-# React + Vite
+# Ishwar S Patil | Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive personal portfolio built with React and Vite. This project showcases a developer’s profile through a polished single-page experience featuring a hero section, about section, skills, featured projects, and a contact form.
 
-Currently, two official plugins are available:
+## ✨ Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This portfolio is designed to present a professional online presence in a clean and visually appealing way. It combines modern frontend practices with a simple structure, making it easy to customize for personal branding or future expansion.
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+- Responsive one-page portfolio layout
+- Smooth navigation between sections
+- Dynamic hero section with a time-based greeting
+- About section with personal introduction and profile image
+- Skills section with visual progress indicators
+- Projects section with project cards and links
+- Contact section with a simple interactive form
+- Light/dark theme toggle with saved preference
+- Fast development experience using Vite
 
-Note: This will impact Vite dev & build performances.
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- React 19
+- Vite 8
+- React Router DOM
+- CSS3
+- ESLint
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📁 Project Structure
+
+```bash
+src/
+├── components/
+│   ├── About/
+│   ├── Contact/
+│   ├── Footer/
+│   ├── Header/
+│   ├── Hero/
+│   ├── Projects/
+│   ├── Skills/
+│   └── ThemeToggle/
+├── data/
+│   └── projects.js
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+## ▶️ Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js (recommended: latest LTS version)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone <your-repository-url>
+cd portfolio
+```
+
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the development server:
+
+```bash
+npm run dev
+```
+
+4. Open your browser and visit:
+
+```bash
+http://localhost:5173
+```
+
+## 📦 Available Scripts
+
+- `npm run dev` — starts the local development server
+- `npm run build` — builds the app for production
+- `npm run preview` — previews the production build locally
+- `npm run lint` — runs ESLint checks
+
+## 🧱 Build Verification
+
+The project was verified successfully by running:
+
+```bash
+npm run build
+```
+
+This completed successfully and generated a production build in the `dist` folder.
+
+## 🎨 Customization
+
+You can personalize the portfolio by updating:
+
+- The content in the component files under `src/components`
+- Project data in `src/data/projects.js`
+- Styling in each component’s CSS file
+- Images in the `public` folder
+
+## 📝 Notes
+
+The contact form is currently front-end only and shows a confirmation alert when submitted. For production use, it can be connected to a backend or email service.
+
+## 🤝 Contact
+
+Feel free to reach out through the contact section on the website if you want to connect or discuss opportunities.
+
+## ⭐ Acknowledgements
+
+- React
+- Vite
+- Open-source community and modern web development tools
